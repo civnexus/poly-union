@@ -9,5 +9,6 @@ Import `civnexus/poly-union` from GitHub and deploy `main`. Use the repository r
 ## Forms and external assets
 
 - Digital Citizenship embeds the Tally form `mOMa4M` with dynamic height and a direct Tally link.
-- Contact and Ambassador forms prepare drafts addressed to `info@polynesianunion.com`. Visitors review and send from their email app.
-- Photography, the logo, and the Sacred Alliance PDF use the existing Unsplash and Zyro asset URLs. The typefaces load from Google Fonts and have system fallbacks.
+- The Contact form prepares a draft addressed to `info@polynesianunion.com`. The Ambassador Program lists the same address for direct expressions of interest.
+- The brand mark, touch icon, and social preview image are stored in `assets/`. The sharing tags use the canonical production domain.
+- Photography and the Sacred Alliance PDF use existing Unsplash and Zyro asset URLs. The typefaces load from Google Fonts and have system fallbacks.
